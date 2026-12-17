@@ -4,5 +4,7 @@ let button= document.getElementById("incrementBtn")
 let count=0;
 counter.textContent =count;
 function handleIncrement(){
-	alert(count++)
+	alert(count++);
+	counter.textContent = count;
 }
+button.addEventListener("click",handleIncrement)
